@@ -2259,7 +2259,7 @@ return Library
 -- USAGE EXAMPLE #1 — NATIVE STYLE (simplest, recommended for new scripts)
 -- ==========================================
 --[[
-local RoxyHub = loadstring(game:HttpGet("https://raw.githubusercontent.com/user/repo/main/roxyhub.lua"))()
+local RoxyHub = loadstring(game:HttpGet("https://https://raw.githubusercontent.com/natdanai49177/RoxyHub_UI_Library/refs/heads/main/RoxyHub_UI_Library.lua"))()
 
 local Window = RoxyHub:CreateWindow({
     Title = "Roxy Hub",
@@ -2286,7 +2286,7 @@ RoxyHub:Notify({ Title = "Roxy Hub", Content = "Script loaded.", Duration = 5 })
 -- USAGE EXAMPLE #2 — FLUENT STYLE (for code ported from Fluent-based generators)
 -- ==========================================
 --[[
-local Fluent = loadstring(game:HttpGet("https://raw.githubusercontent.com/user/repo/main/roxyhub.lua"))()
+local Fluent = loadstring(game:HttpGet("https://https://raw.githubusercontent.com/natdanai49177/RoxyHub_UI_Library/refs/heads/main/RoxyHub_UI_Library.lua"))()
 local SaveManager = Fluent.SaveManager
 local InterfaceManager = Fluent.InterfaceManager
 
